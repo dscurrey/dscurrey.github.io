@@ -1,8 +1,10 @@
 # Site settings
 name: Dylan Currey
 email: dscurrey@outlook.com
-canonical_url: https://dscurrey.co.uk
+canonical_url: https://dcurrey.co.uk   # must match CNAME
 keywords: "developer, software developer, C#, .NET, T-SQL, Docker, Linux, self-hosting, Middlesbrough"
+# Meta description for search results and link previews (falls back to `summary`)
+description: "Dylan Currey, software developer in Middlesbrough working in C#, .NET and T-SQL on legacy modernisation, plus self-hosting."
 skills: "Developer" #"BSc Computer Science Student (Hons) (First Class) Graduate"
 baseurl:
 
